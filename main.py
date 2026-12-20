@@ -3,8 +3,8 @@
 Writes entry.txt to $MAKEFUN_OUTPUT_DIR (default /output) and prints it."""
 import os
 
-LINE = ("Dad said, 'Never pay a plumber for what YouTube can teach you.' "
-        "I saved $200, flooded the kitchen, and now the goldfish have a duplex.")
+LINE = ("'Never pay a plumber for what YouTube can teach you,' said Dad. "
+        "I saved $200, flooded the kitchen, and the goldfish now own a duplex.")
 
 def main():
     assert 1 <= len(LINE) <= 140, len(LINE)
